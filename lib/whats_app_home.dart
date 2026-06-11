@@ -5,7 +5,7 @@ import 'package:whats_app_clone/custom_search_widget.dart';
 import 'package:whats_app_clone/models/chat_data_model.dart';
 import 'package:whats_app_clone/models/setting_model.dart';
 import 'package:whats_app_clone/screens/calls_screen.dart';
-import 'package:whats_app_clone/screens/chat_details_screen.dart';
+import 'package:whats_app_clone/screens/chat_screen.dart';
 import 'package:whats_app_clone/screens/chats_screen.dart';
 import 'package:whats_app_clone/screens/groups_screen.dart';
 import 'package:whats_app_clone/screens/recents_screen.dart';
@@ -46,56 +46,6 @@ class _WhatsAppHomeState extends State<WhatsAppHome> {
         lastMessage: "Hi How  are you?",
         mssgCount: 1),
   ];
-  // List chatList = [
-  //   {
-  //     "name": "Ali",
-  //     "lastMssg": "Alsalam alikom!",
-  //     "time": "5:01",
-  //     "imagePath": "assets/images/image_1.jpg",
-  //   },
-  //   {
-  //     "name": "Ahmed",
-  //     "lastMssg": "Alsalam alikom!",
-  //     "time": "5:01",
-  //     "imagePath": "assets/images/image_2.jpg",
-  //   },
-  //   {
-  //     "name": "Ali",
-  //     "lastMssg": "Alsalam alikom!",
-  //     "time": "5:01",
-  //     "imagePath": "assets/images/image_1.jpg",
-  //   },
-  //   {
-  //     "name": "Ahmed",
-  //     "lastMssg": "Alsalam alikom!",
-  //     "time": "5:01",
-  //     "imagePath": "assets/images/image_2.jpg",
-  //   },
-  //   {
-  //     "name": "Ali",
-  //     "lastMssg": "Alsalam alikom!",
-  //     "time": "5:01",
-  //     "imagePath": "assets/images/image_1.jpg",
-  //   },
-  //   {
-  //     "name": "Ahmed",
-  //     "lastMssg": "Alsalam alikom!",
-  //     "time": "5:01",
-  //     "imagePath": "assets/images/image_2.jpg",
-  //   },
-  //   {
-  //     "name": "Ali",
-  //     "lastMssg": "Alsalam alikom!",
-  //     "time": "5:01",
-  //     "imagePath": "assets/images/image_1.jpg",
-  //   },
-  //   {
-  //     "name": "Ahmed",
-  //     "lastMssg": "Alsalam alikom!",
-  //     "time": "5:01",
-  //     "imagePath": "assets/images/image_2.jpg",
-  //   },
-  // ];
   int _currentIndex = 3;
   final List<Widget> _pages = const [
     CallsScreen(),
@@ -168,7 +118,7 @@ class _WhatsAppHomeState extends State<WhatsAppHome> {
                 Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => ChatDetailsScreen(
+                      builder: (context) => ChatScreen(
                         chatData: chatList[index],
                       ),
                     ));
